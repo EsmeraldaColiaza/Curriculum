@@ -1,0 +1,162 @@
+:root {
+    --color-fondo-izquierda: #f6f0ef;
+    --color-fondo-derecha: #f8f8f8;
+    --color-primario: #333;
+    --color-texto: #555;
+    --color-linea-divisora: #ddd;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #eee;
+}
+
+.resume-container {
+    display: flex;
+    width: 900px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    background-color: white;
+}
+
+.left-column {
+    width: 35%;
+    background-color: var(--color-fondo-izquierda);
+    padding: 2.5rem 2rem;
+    color: var(--color-texto);
+}
+
+.right-column {
+    width: 65%;
+    background-color: var(--color-fondo-derecha);
+    padding: 2.5rem 2.5rem;
+}
+
+.perfil-container {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.perfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.contact-section ul,
+.education-section ul,
+.habilidades-section ul {
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.contact-section ul li,
+.education-section ul li,
+.habilidades-section ul li {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+h1, h2, h3 {
+    color: var(--color-primario);
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+h2 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    border-bottom: 2px solid var(--color-linea-divisora);
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    margin: 0;
+    font-size: 1rem;
+}
+
+p {
+    font-size: 0.9rem;
+    margin: 0.5rem 0;
+}
+
+hr {
+    border: none;
+    border-top: 2px dashed var(--color-linea-divisora);
+    margin: 1.5rem 0;
+}
+
+/* Lista de contacto */
+.contact-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-section ul li {
+    margin-bottom: 0.5rem;
+    font-size: 0.9rem;
+}
+
+/* Iconos */
+.contact-section .fas, .contact-section .fab,  .education-section .fas, .experience-section .fas {
+    color: var(--color-primario);
+    margin-right: 10px;
+}
+
+/* Línea de encabezado */
+.header-hr {
+    border: none;
+    border-top: 2px solid var(--color-primario);
+    width: 400px;
+    margin-left: 0;
+}
+.skills-section h3 {
+    margin-top: 0;
+    margin-bottom: 0.25rem;
+    font-size: 1rem;
+}
+
+.skills-section ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 1.5rem;
+}
+
+.skills-section ul ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+    margin-top: 0.5rem;
+}
+.certifications-section ul {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 1.5rem;
+}
+
+.certifications-section ul li {
+    margin-bottom: 1rem;
+}
+
+.certifications-section h3 {
+    margin-top: 0;
+    margin-bottom: 0.25rem;
+}
+
+.certifications-section p {
+    font-size: 0.9rem;
+    margin-top: 0;
+    margin-bottom: 0;
+}
